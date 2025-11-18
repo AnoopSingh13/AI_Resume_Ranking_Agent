@@ -1,0 +1,5 @@
+Sonal Verma
+Email: sonal@example.com
+Software Engineer with 2 years experience. Strong Java and AWS background. Interested to move into ML.
+Skills: Java, AWS, Docker, Linux, Git
+Education: M.Sc Computer Science

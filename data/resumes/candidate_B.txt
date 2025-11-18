@@ -1,0 +1,5 @@
+Ravi Kumar
+Email: ravi@example.com
+Data Analyst with 3 years experience. Worked extensively with SQL, Excel, Tableau and Python (pandas).
+Skills: SQL, Excel, Tableau, Python, pandas, visualization
+Education: B.Sc in Statistics

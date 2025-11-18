@@ -1,0 +1,7 @@
+Job Description 1: Enterprise Automation Engineer
+ (AI Agent Workflow)
+ We are seeking an Enterprise Automation Engineer to design and deploy AI-powered workflow
+ automation agents. Responsibilities include analyzing business processes, integrating AI agents
+ with enterprise systems (CRM, ERP, HRMS), and streamlining operations with intelligent
+ automation solutions. Applicants should be proficient in Python, APIs, enterprise integrations, and
+ basic machine learning concepts

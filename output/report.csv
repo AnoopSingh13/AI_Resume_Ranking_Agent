@@ -1,0 +1,4 @@
+name,score,fit,skills,missing,summary
+candidate_A.txt,66.0,Average,deep learning;docker;machine learning;nlp;pandas;python;pytorch;r;rest api;sql;tensorflow,,"candidate_A: Score 66.0%. Top skills: deep learning, docker, machine learning, nlp, pandas, python. Missing skills: None."
+candidate_B.txt,50.08,Average,excel;pandas;python;r;sql;tableau,machine learning;nlp;tensorflow;pytorch;docker,"candidate_B: Score 50.08%. Top skills: excel, pandas, python, r, sql, tableau. Missing skills: machine learning, nlp, tensorflow, pytorch, docker."
+candidate_C.txt,49.08,Poor,aws;docker;git;java;linux;r,python;machine learning;nlp;sql;tensorflow;pytorch,"candidate_C: Score 49.08%. Top skills: aws, docker, git, java, linux, r. Missing skills: python, machine learning, nlp, sql, tensorflow, pytorch."

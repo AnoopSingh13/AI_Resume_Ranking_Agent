@@ -1,0 +1,7 @@
+Job Description 2: AI Solutions Specialist 
+Enterprise Agent Systems
+ We are looking for an AI Solutions Specialist to develop intelligent agents for enterprise
+ departments such as HR, Finance, Sales, and IT. The role includes building agent pipelines,
+ orchestrating multi-agent systems, and leveraging LLMs for automation, knowledge retrieval, and
+ workflow optimization. Experience with LangChain, vector databases, and cloud deployment is
+ preferred

@@ -1,0 +1,5 @@
+Anoop Singh
+Email: anoop@example.com
+Experienced Machine Learning Engineer with 4 years of experience building NLP and deep learning systems.
+Skills: Python, NLP, PyTorch, TensorFlow, scikit-learn, pandas, SQL, Docker, REST API
+Education: B.Tech in Computer Science
